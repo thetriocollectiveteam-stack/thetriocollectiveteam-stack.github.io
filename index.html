@@ -5,50 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Trio Collective</title>
 <style>
-  body { font-family: Arial, sans-serif; margin: 0; color: #222; line-height: 1.6; }
-  header { background: #111; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
-  header a { color: #fff; text-decoration: none; margin-left: 18px; }
-  .hero { text-align: center; padding: 80px 24px; background: #f6f1ea; }
-  .hero h1 { font-size: 40px; margin: 0 0 12px; }
-  .hero p { font-size: 18px; color: #555; max-width: 600px; margin: 0 auto 24px; }
-  .button { background: #111; color: #fff; padding: 12px 26px; text-decoration: none; border-radius: 6px; }
+  body { font-family: Arial, sans-serif; margin: 0; color: #333; line-height: 1.6; background: #ffffff; }
+  header { background: #ffffff; padding: 20px 24px 10px; text-align: center; border-bottom: 3px solid #9CAF88; }
+  header img.logo { max-height: 110px; max-width: 80%; }
+  nav { text-align: center; padding: 10px 0 14px; }
+  nav a { color: #6B8F5E; text-decoration: none; margin: 0 16px; font-weight: bold; }
+  .banner img { width: 100%; max-height: 380px; object-fit: cover; display: block; }
+  .hero { text-align: center; padding: 50px 24px; background: #F2F5EE; }
+  .hero h1 { font-size: 38px; margin: 0 0 12px; color: #4A6741; }
+  .hero p { font-size: 18px; color: #666; max-width: 600px; margin: 0 auto 24px; }
+  .button { background: #9CAF88; color: #fff; padding: 12px 26px; text-decoration: none; border-radius: 6px; font-weight: bold; }
+  .button:hover { background: #87A878; }
   section { padding: 50px 24px; max-width: 900px; margin: 0 auto; }
-  h2 { text-align: center; }
+  h2 { text-align: center; color: #4A6741; }
+  .gallery { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+  .gallery img { width: 200px; height: 200px; object-fit: cover; border-radius: 8px; border: 1px solid #C9D6BE; }
   .cards { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
-  .card { border: 1px solid #ddd; border-radius: 8px; padding: 20px; width: 250px; text-align: center; }
-  .card a { color: #111; font-weight: bold; text-decoration: none; }
-  footer { background: #111; color: #aaa; text-align: center; padding: 24px; font-size: 14px; }
-  footer a { color: #fff; text-decoration: none; }
+  .card { border: 1px solid #C9D6BE; border-radius: 8px; padding: 20px; width: 250px; text-align: center; background: #ffffff; }
+  .card a { color: #6B8F5E; font-weight: bold; text-decoration: none; }
+  footer { background: #9CAF88; color: #ffffff; text-align: center; padding: 24px; font-size: 14px; }
+  footer a { color: #ffffff; text-decoration: none; }
 </style>
 </head>
 <body>
 
 <header>
-  <strong>The Trio Collective</strong>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#shop">Shop</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <img class="logo" src="logo.png" alt="The Trio Collective">
 </header>
 
+<nav>
+  <a href="#about">About</a>
+  <a href="#shop">Shop</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="banner">
+  <img src="banner.png" alt="The Trio Collective banner">
+</div>
+
 <div class="hero">
-  <h1>Personalized Bridal &amp; Christmas Gifts</h1>
-  <p>Bachelorette favorites, wedding day gifts, and Christmas gifts for dog lovers — made to order in the USA.</p>
+  <h1>Welcome to The Trio Collective</h1>
+  <p>We're The Trio Collective, a new small Etsy business creating original designs for life's most memorable moments. — made to order in the USA.</p>
   <a class="button" href="https://www.etsy.com/shop/Thetriocollective">Shop on Etsy</a>
 </div>
 
+<section id="featured">
+  <h2>Featured Favorites</h2>
+  <div class="gallery">
+    <img src="Photo 1.png" alt="Featured product 1">
+    <img src="Photo 2.png" alt="Featured product 2">
+    <img src="Photo 3.png" alt="Featured product 3">
+    <img src="Photo 4.png" alt="Featured product 4">
+  </div>
+</section>
+
 <section id="about">
   <h2>About Us</h2>
-  <p>We're The Trio Collective, a new small Etsy business creating original designs for life's most memorable moments.</p>
+  <p>We're The Trio Collective, a new small Etsy business creating original designs for life's most memorable moments. Shop small, support independent creatives, grab your cowboy boots, and make some unforgettable memories with your girls! 🤍
+
+Three and a half women brought together by creativity, friendship, family, and a shared love of great design and style.
+
+We each bring our own creative sense, personality, and style to everything we choose and create.
+
+Our shop is a collection of our favorite things—pieces that make us laugh, bring us joy, spark a little inspiration, and, most importantly, bring us together.
+
+Some are designed by us, some are inspired by the things we love, and all are chosen with a lot of thought and a little bit of fun.
+
+Thanks for being here, exploring our collection, and sharing in the things that make us smile.
+
+Welcome to The Trio Collective.</p>
 </section>
 
 <section id="shop">
   <h2>Featured</h2>
   <div class="cards">
-    <div class="card"><h3>Western Bachelorette</h3><p>Wild Wild Wife shirts, Hoe Down tanks, and bride tribe hats for Nashville and country bachelorettes.</p><p><a href="https://www.etsy.com/shop/Thetriocollective">Shop the collection →</a></p></div>
-    <div class="card"><h3>Christmas Gifts for Dog Lovers</h3><p>Dachshund mugs, stockings and wrapping paper, plus cozy polar bear sweatshirts and totes.</p><p><a href="https://www.etsy.com/shop/Thetriocollective">Shop the collection →</a></p></div>
-    <div class="card"><h3>Wedding Day Gifts</h3><p>Bride and groom robes, groom slides, and gifts for the whole wedding party.</p><p><a href="https://www.etsy.com/shop/Thetriocollective">Shop the collection →</a></p></div>
+    <div class="card"><h3>Bachelorette Apparel</h3><p>Wild Wild Wife shirts, Hoe Down tanks, and bride tribe hats for Nashville and country bachelorettes.</p><p><a href="https://www.etsy.com/shop/Thetriocollective">Shop the collection →</a></p></div>
+    <div class="card"><h3>Unique Gifts</h3><p>Dachshund mugs, stockings and wrapping paper, plus cozy polar bear sweatshirts and totes.</p><p><a href="https://www.etsy.com/shop/Thetriocollective">Shop the collection →</a></p></div>
   </div>
 </section>
 
